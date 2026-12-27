@@ -1,1 +1,1 @@
-# this source code helps you to build geminiAi clone . project includes basic /responsive templete of geminiAi (used geminiAi api ) tech stack- HTML, CSS, JS, REACTJS
+# this source code helps you to build geminiAi clone . project includes basic /responsive templete of geminiAi (used geminiAi api ) tech stack- HTML, CSS, JS, REACTJS. In App you ask any question in chat box geminiAI process that request and give you answer
